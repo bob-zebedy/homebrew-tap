@@ -1,6 +1,6 @@
 cask "codexbar@5" do
-  version "5.3.2"
-  sha256 "a9944078cf9659921bd2a21ed78fbdd70ab89f74b8fa7a2647c55a080cf624d9"
+  version "5.3.3"
+  sha256 "d339226949dff2f533d9461bae14ead9aac7f42bc5d52802471063f6df0642a2"
 
   url "https://codexbar.zabrian.app/download/CodexBar-v#{version}.dmg"
   name "CodexBar"
